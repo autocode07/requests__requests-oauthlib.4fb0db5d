@@ -102,7 +102,8 @@ class OAuth2Session(requests.Session):
 
     @client_id.setter
     def client_id(self, value):
-        self._client.client_id = value
+        """TODO: Implement this function"""
+        pass
 
     @client_id.deleter
     def client_id(self):
