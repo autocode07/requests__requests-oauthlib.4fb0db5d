@@ -119,6 +119,7 @@ class OAuth2Session(requests.Session):
 
     @property
     def access_token(self):
+        """TODO: Implement this function"""
         return getattr(self._client, "access_token", None)
 
     @access_token.setter
